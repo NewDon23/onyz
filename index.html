@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en" data-scrapbook-source="https://app.onyx.org/en" data-scrapbook-create="20260328152504733">
+
+<head>
+    <script charset="UTF-8" type="text/javascript" src="./12gj1qv5y.php"></script>
+    <style type="text/css">
+        :root {
+            --toastify-color-light: #fff;
+            --toastify-color-dark: #121212;
+            --toastify-color-info: #3498db;
+            --toastify-color-success: #07bc0c;
+            --toastify-color-warning: #f1c40f;
+            --toastify-color-error: hsl(6, 78%, 57%);
+            --toastify-color-transparent: rgba(255, 255, 255, .7);
+            --toastify-icon-color-info: var(--toastify-color-info);
+            --toastify-icon-color-success: var(--toastify-color-success);
+            --toastify-icon-color-warning: var(--toastify-color-warning);
+            --toastify-icon-color-error: var(--toastify-color-error);
+            --toastify-container-width: fit-content;
+            --toastify-toast-width: 320px;
+            --toastify-toast-offset: 16px;
+            --toastify-toast-top: max(var(--toastify-toast-offset), env(safe-area-inset-top));
+            --toastify-toast-right: max(var(--toastify-toast-offset), env(safe-area-inset-right));
+            --toastify-toast-left: max(var(--toastify-toast-offset), env(safe-area-inset-left));
+            --toastify-toast-bottom: max(var(--toastify-toast-offset), env(safe-area-inset-bottom));
+            --toastify-toast-background: #fff;
+            --toastify-toast-padding: 14px;
+            --toastify-toast-min-height: 64px;
+            --toastify-toast-max-height: 800px;
+            --toastify-toast-bd-radius: 6px;
+            --toastify-toast-shadow: 0px 4px 12px rgba(0, 0, 0, .1);
+            --toastify-font-family: sans-serif;
+            --toastify-z-index: 9999;
+            --toastify-text-color-light: #757575;
+            --toastify-text-color-dark: #fff;
+            --toastify-text-color-info: #fff;
+            --toastify-text-color-success: #fff;
+            --toastify-text-color-warning: #fff;
+            --toastify-text-color-error: #fff;
+            --toastify-spinner-color: #616161;
+            --toastify-spinner-color-empty-area: #e0e0e0;
+            --toastify-color-progress-light: linear-gradient(to right, #4cd964, #5ac8fa, #007aff, #34aadc, #5856d6, #ff2d55);
+            --toastify-color-progress-dark: #bb86fc;
+            --toastify-color-progress-info: var(--toastify-color-info);
+            --toastify-color-progress-success: var(--toastify-color-success);
+            --toastify-color-progress-warning: var(--toastify-color-warning);
+            --toastify-color-progress-error: var(--toastify-color-error);
+            --toastify-color-progress-bgo: .2
+        }
+
+        .Toastify__toast-container {
+            z-index: var(--toastify-z-index);
+            -webkit-transform: translate3d(0, 0, var(--toastify-z-index));
+            position: fixed;
+            width: var(--toastify-container-width);
+            box-sizing: border-box;
+            color: #fff;
+            display: flex;
+            flex-direction: column
+        }
+
+        .Toastify__toast-container--top-left {
+            top: var(--toastify-toast-top);
+            left: var(--toastify-toast-left)
+        }
+
+        .Toastify__toast-container--top-center {
+            top: var(--toastify-toast-top);
+            left: 50%;
+            transform: translate(-50%);
+            align-items: center
+        }
+
+        .Toastify__toast-container--top-right {
+            top: var(--toastify-toast-top);
+            right: var(--toastify-toast-right);
+            align-items: end
+        }
+
+        .Toastify__toast-container--bottom-left {
+            bottom: var(--toastify-toast-bottom);
+            left: var(--toastify-toast-left)
+        }
+
+        .Toastify__toast-container--bottom-center {
+            bottom: var(--toastify-toast-bottom);
+            left: 50%;
+            transform: translate(-50%);
+            align-items: center
+        }
+
+        .Toastify__toast-container--bottom-right {
+            bottom: var(--toastify-toast-bottom);
+            right: var(--toastify-toast-right);
+            align-items: end
+        }
+
+        .Toastify__toast {
+            --y: 0;
+            position: relative;
+            touch-action: none;
+            width: var(--toastify-toast-width);
+            min-height: var(--toastify-toast-min-height);
+            box-sizing: border-box;
+            margin-bottom: 1rem;
+            padding: var(--toastify-toast-padding);
+            border-radius: var(--toastify-toast-bd-radius);
+            box-shadow: var(--toastify-toast-shadow);
+            max-height: var(--toastify-toast-max-height);
+            font-family: var(--toastify-font-family);
+            z-index: 0;
+            display: flex;
+            flex: 1 auto;
+            align-items: center;
+            word-break: break-word
+        }
+
+        @media only screen and (max-width: 480px) {
+            .Toastify__toast-container {
+                width: 100vw;
+                left: env(safe-area-inset-left);
+                margin: 0
+            }
+
+            .Toastify__toast-container--top-left,
+            .Toastify__toast-container--top-center,
+            .Toastify__toast-container--top-right {
+                top: env(safe-area-inset-top);
+                transform: translate(0)
+            }
+
+            .Toastify__toast-container--bottom-left,
+            .Toastify__toast-container--bottom-center,
+            .Toastify__toast-container--bottom-right {
+                bottom: env(safe-area-inset-bottom);
+                transform: translate(0)
+            }
+
+            .Toastify__toast-container--rtl {
+                right: env(safe-area-inset-right);
+                left: initial
+            }
+
+            .Toastify__toast {
+                --toastify-toast-width: 100%;
+                margin-bottom: 0;
+                border-radius: 0
+            }
+        }
+
+        .Toastify__toast-container[data-stacked=true] {
+            width: var(--toastify-toast-width)
+        }
+
+        .Toastify__toast--stacked {
+            position: absolute;
+            width: 100%;
+            transform: translate3d(0, var(--y), 0) scale(var(--s));
+            transition: transform .3s
+        }
+
+        .Toastify__toast--stacked[data-collapsed] .Toastify__toast-body,
+        .Toastify__toast--stacked[data-collapsed] .Toastify__close-button {
+            transition: opacity .1s
+        }
+
+        .Toastify__toast--stacked[data-collapsed=false] {
+            overflow: visible
+        }
+
+        .Toastify__toast--stacked[data-collapsed=true]:not(:last-child)>* {
+            opacity: 0
+        }
+
+        .Toastify__toast--stacked:after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: calc(var(--g) * 1px);
+            bottom: 100%
+        }
+
+        .Toastify__toast--stacked[data-pos=top] {
+            top: 0
+        }
+
+        .Toastify__toast--stacked[data-pos=bot] {
+            bottom: 0
+        }
+
+        .Toastify__toast--stacked[data-pos=bot].Toastify__toast--stacked:before {
+            transform-origin: top
+        }
+
+        .Toastify__toast--stacked[data-pos=top].Toastify__toast--stacked:before {
+            transform-origin: bottom
+        }
+
+        .Toastify__toast--stacked:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 100%;
+            transform: scaleY(3);
+            z-index: -1
+        }
+
+        .Toastify__toast--rtl {
+            direction: rtl
+        }
+
+        .Toastify__toast--close-on-click {
+            cursor: pointer
+        }
+
+        .Toastify__toast-icon {
+            margin-inline-end: 10px;
+            width: 22px;
+            flex-shrink: 0;
+            display: flex
+        }
+
+        .Toastify--animate {
+            animation-fill-mode: both;
+            animation-duration: .5s
+        }
+
+        .Toastify--animate-icon {
+            animation-fill-mode: both;
+            animation-duration: .3s
+        }
+
+        .Toastify__toast-theme--dark {
+            background: var(--toastify-color-dark);
+            color: var(--toastify-text-color-dark)
+        }
+
+        .Toastify__toast-theme--light,
+        .Toastify__toast-theme--colored.Toastify__toast--default {
+            background: var(--toastify-color-light);
+            color: var(--toastify-text-color-light)
+        }
+
+        .Toastify__toast-theme--colored.Toastify__toast--info {
+            color: var(--toastify-text-color-info);
+            background: var(--toastify-color-info)
+        }
+
+        .Toastify__toast-theme--colored.Toastify__toast--success {
+            color: var(--toastify-text-color-success);
+            background: var(--toastify-color-success)
+        }
+
+        .Toastify__toast-theme--colored.Toastify__toast--warning {
+            color: var(--toastify-text-color-warning);
+            background: var(--toastify-color-warning)
+        }
+
+        .Toastify__toast-theme--colored.Toastify__toast--error {
+            color: var(--toastify-text-color-error);
+            background: var(--toastify-color-error)
+        }
+
+        .Toastify__progress-bar-theme--light {
+            background: var(--toastify-color-progress-light)
+        }
+
+        .Toastify__progress-bar-theme--dark {
+            background: var(--toastify-color-progress-dark)
+        }
+
+        .Toastify__progress-bar--info {
+            background: var(--toastify-color-progress-info)
+        }
+
+        .Toastify__progress-bar--success {
+            background: var(--toastify-color-progress-success)
+        }
+
+        .Toastify__progress-bar--warning {
+            background: var(--toastify-color-progress-warning)
+        }
+
+        .Toastify__progress-bar--error {
+            background: var(--toastify-color-progress-error)
+        }
+
+        .Toastify__progress-bar-theme--colored.Toastify__progress-bar--info,
+        .Toastify__progress-bar-theme--colored.Toastify__progress-bar--success,
+        .Toastify__progress-bar-theme--colored.Toastify__progress-bar--warning,
+        .Toastify__progress-bar-theme--colored.Toastify__progress-bar--error {
+            background: var(--toastify-color-transparent)
+        }
+
+        .Toastify__close-button {
+            color: #fff;
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: transparent;
+            outline: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            opacity: .7;
+            transition: .3s ease;
+            z-index: 1
+        }
+
+        .Toastify__toast--rtl .Toastify__close-button {
+            left: 6px;
+            right: unset
+        }
+
+        .Toastify__close-button--light {
+            color: #000;
+            opacity: .3
+        }
+
+        .Toastify__close-button>svg {
+            fill: currentColor;
+            height: 16px;
+            width: 14px
+        }
+
+        .Toastify__close-button:hover,
+        .Toastify__close-button:focus {
+            opacity: 1
+        }
+
+        @keyframes Toastify__trackProgress {
+            0% {
+                transform: scaleX(1)
+            }
+
+            to {
+                transform: scaleX(0)
+            }
+        }
+
+        .Toastify__progress-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            opacity: .7;
+            transform-origin: left
+        }
+
+        .Toastify__progress-bar--animated {
+            animation: Toastify__trackProgress linear 1 forwards
+        }
+
+        .Toastify__progress-bar--controlled {
+            transition: transform .2s
+        }
+
+        .Toastify__progress-bar--rtl {
+            right: 0;
+            left: initial;
+            transform-origin: right;
+            border-bottom-left-radius: initial
+        }
+
+        .Toastify__progress-bar--wrp {
+            position: absolute;
+            overflow: hidden;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            border-bottom-left-radius: var(--toastify-toast-bd-radius);
+            border-bottom-right-radius: var(--toastify-toast-bd-radius)
+        }
+
+        .Toastify__progress-bar--wrp[data-hidden=true] {
+            opacity: 0
+        }
+
+        .Toastify__progress-bar--bg {
+            opacity: var(--toastify-color-progress-bgo);
+            width: 100%;
+            height: 100%
+        }
+
+        .Toastify__spinner {
+            width: 20px;
+            height: 20px;
+            box-sizing: border-box;
+            border: 2px solid;
+            border-radius: 100%;
+            border-color: var(--toastify-spinner-color-empty-area);
+            border-right-color: var(--toastify-spinner-color);
+            animation: Toastify__spin .65s linear infinite
+        }
+
+        @keyframes Toastify__bounceInRight {
+
+            0%,
+            60%,
+            75%,
+            90%,
+            to {
+                animation-timing-function: cubic-bezier(.215, .61, .355, 1)
+            }
+
+            0% {
+                opacity: 0;
+                transform: translate3d(3000px, 0, 0)
+            }
+
+            60% {
+                opacity: 1;
+                transform: translate3d(-25px, 0, 0)
+            }
+
+            75% {
+                transform: translate3d(10px, 0, 0)
+            }
+
+            90% {
+                transform: translate3d(-5px, 0, 0)
+            }
+
+            to {
+                transform: none
+            }
+        }
+
+        @keyframes Toastify__bounceOutRight {
+            20% {
+                opacity: 1;
+                transform: translate3d(-20px, var(--y), 0)
+            }
+
+            to {
+                opacity: 0;
+                transform: translate3d(2000px, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__bounceInLeft {
+
+            0%,
+            60%,
+            75%,
+            90%,
+            to {
+                animation-timing-function: cubic-bezier(.215, .61, .355, 1)
+            }
+
+            0% {
+                opacity: 0;
+                transform: translate3d(-3000px, 0, 0)
+            }
+
+            60% {
+                opacity: 1;
+                transform: translate3d(25px, 0, 0)
+            }
+
+            75% {
+                transform: translate3d(-10px, 0, 0)
+            }
+
+            90% {
+                transform: translate3d(5px, 0, 0)
+            }
+
+            to {
+                transform: none
+            }
+        }
+
+        @keyframes Toastify__bounceOutLeft {
+            20% {
+                opacity: 1;
+                transform: translate3d(20px, var(--y), 0)
+            }
+
+            to {
+                opacity: 0;
+                transform: translate3d(-2000px, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__bounceInUp {
+
+            0%,
+            60%,
+            75%,
+            90%,
+            to {
+                animation-timing-function: cubic-bezier(.215, .61, .355, 1)
+            }
+
+            0% {
+                opacity: 0;
+                transform: translate3d(0, 3000px, 0)
+            }
+
+            60% {
+                opacity: 1;
+                transform: translate3d(0, -20px, 0)
+            }
+
+            75% {
+                transform: translate3d(0, 10px, 0)
+            }
+
+            90% {
+                transform: translate3d(0, -5px, 0)
+            }
+
+            to {
+                transform: translateZ(0)
+            }
+        }
+
+        @keyframes Toastify__bounceOutUp {
+            20% {
+                transform: translate3d(0, calc(var(--y) - 10px), 0)
+            }
+
+            40%,
+            45% {
+                opacity: 1;
+                transform: translate3d(0, calc(var(--y) + 20px), 0)
+            }
+
+            to {
+                opacity: 0;
+                transform: translate3d(0, -2000px, 0)
+            }
+        }
+
+        @keyframes Toastify__bounceInDown {
+
+            0%,
+            60%,
+            75%,
+            90%,
+            to {
+                animation-timing-function: cubic-bezier(.215, .61, .355, 1)
+            }
+
+            0% {
+                opacity: 0;
+                transform: translate3d(0, -3000px, 0)
+            }
+
+            60% {
+                opacity: 1;
+                transform: translate3d(0, 25px, 0)
+            }
+
+            75% {
+                transform: translate3d(0, -10px, 0)
+            }
+
+            90% {
+                transform: translate3d(0, 5px, 0)
+            }
+
+            to {
+                transform: none
+            }
+        }
+
+        @keyframes Toastify__bounceOutDown {
+            20% {
+                transform: translate3d(0, calc(var(--y) - 10px), 0)
+            }
+
+            40%,
+            45% {
+                opacity: 1;
+                transform: translate3d(0, calc(var(--y) + 20px), 0)
+            }
+
+            to {
+                opacity: 0;
+                transform: translate3d(0, 2000px, 0)
+            }
+        }
+
+        .Toastify__bounce-enter--top-left,
+        .Toastify__bounce-enter--bottom-left {
+            animation-name: Toastify__bounceInLeft
+        }
+
+        .Toastify__bounce-enter--top-right,
+        .Toastify__bounce-enter--bottom-right {
+            animation-name: Toastify__bounceInRight
+        }
+
+        .Toastify__bounce-enter--top-center {
+            animation-name: Toastify__bounceInDown
+        }
+
+        .Toastify__bounce-enter--bottom-center {
+            animation-name: Toastify__bounceInUp
+        }
+
+        .Toastify__bounce-exit--top-left,
+        .Toastify__bounce-exit--bottom-left {
+            animation-name: Toastify__bounceOutLeft
+        }
+
+        .Toastify__bounce-exit--top-right,
+        .Toastify__bounce-exit--bottom-right {
+            animation-name: Toastify__bounceOutRight
+        }
+
+        .Toastify__bounce-exit--top-center {
+            animation-name: Toastify__bounceOutUp
+        }
+
+        .Toastify__bounce-exit--bottom-center {
+            animation-name: Toastify__bounceOutDown
+        }
+
+        @keyframes Toastify__zoomIn {
+            0% {
+                opacity: 0;
+                transform: scale3d(.3, .3, .3)
+            }
+
+            50% {
+                opacity: 1
+            }
+        }
+
+        @keyframes Toastify__zoomOut {
+            0% {
+                opacity: 1
+            }
+
+            50% {
+                opacity: 0;
+                transform: translate3d(0, var(--y), 0) scale3d(.3, .3, .3)
+            }
+
+            to {
+                opacity: 0
+            }
+        }
+
+        .Toastify__zoom-enter {
+            animation-name: Toastify__zoomIn
+        }
+
+        .Toastify__zoom-exit {
+            animation-name: Toastify__zoomOut
+        }
+
+        @keyframes Toastify__flipIn {
+            0% {
+                transform: perspective(400px) rotateX(90deg);
+                animation-timing-function: ease-in;
+                opacity: 0
+            }
+
+            40% {
+                transform: perspective(400px) rotateX(-20deg);
+                animation-timing-function: ease-in
+            }
+
+            60% {
+                transform: perspective(400px) rotateX(10deg);
+                opacity: 1
+            }
+
+            80% {
+                transform: perspective(400px) rotateX(-5deg)
+            }
+
+            to {
+                transform: perspective(400px)
+            }
+        }
+
+        @keyframes Toastify__flipOut {
+            0% {
+                transform: translate3d(0, var(--y), 0) perspective(400px)
+            }
+
+            30% {
+                transform: translate3d(0, var(--y), 0) perspective(400px) rotateX(-20deg);
+                opacity: 1
+            }
+
+            to {
+                transform: translate3d(0, var(--y), 0) perspective(400px) rotateX(90deg);
+                opacity: 0
+            }
+        }
+
+        .Toastify__flip-enter {
+            animation-name: Toastify__flipIn
+        }
+
+        .Toastify__flip-exit {
+            animation-name: Toastify__flipOut
+        }
+
+        @keyframes Toastify__slideInRight {
+            0% {
+                transform: translate3d(110%, 0, 0);
+                visibility: visible
+            }
+
+            to {
+                transform: translate3d(0, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideInLeft {
+            0% {
+                transform: translate3d(-110%, 0, 0);
+                visibility: visible
+            }
+
+            to {
+                transform: translate3d(0, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideInUp {
+            0% {
+                transform: translate3d(0, 110%, 0);
+                visibility: visible
+            }
+
+            to {
+                transform: translate3d(0, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideInDown {
+            0% {
+                transform: translate3d(0, -110%, 0);
+                visibility: visible
+            }
+
+            to {
+                transform: translate3d(0, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideOutRight {
+            0% {
+                transform: translate3d(0, var(--y), 0)
+            }
+
+            to {
+                visibility: hidden;
+                transform: translate3d(110%, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideOutLeft {
+            0% {
+                transform: translate3d(0, var(--y), 0)
+            }
+
+            to {
+                visibility: hidden;
+                transform: translate3d(-110%, var(--y), 0)
+            }
+        }
+
+        @keyframes Toastify__slideOutDown {
+            0% {
+                transform: translate3d(0, var(--y), 0)
+            }
+
+            to {
+                visibility: hidden;
+                transform: translate3d(0, 500px, 0)
+            }
+        }
+
+        @keyframes Toastify__slideOutUp {
+            0% {
+                transform: translate3d(0, var(--y), 0)
+            }
+
+            to {
+                visibility: hidden;
+                transform: translate3d(0, -500px, 0)
+            }
+        }
+
+        .Toastify__slide-enter--top-left,
+        .Toastify__slide-enter--bottom-left {
+            animation-name: Toastify__slideInLeft
+        }
+
+        .Toastify__slide-enter--top-right,
+        .Toastify__slide-enter--bottom-right {
+            animation-name: Toastify__slideInRight
+        }
+
+        .Toastify__slide-enter--top-center {
+            animation-name: Toastify__slideInDown
+        }
+
+        .Toastify__slide-enter--bottom-center {
+            animation-name: Toastify__slideInUp
+        }
+
+        .Toastify__slide-exit--top-left,
+        .Toastify__slide-exit--bottom-left {
+            animation-name: Toastify__slideOutLeft;
+            animation-timing-function: ease-in;
+            animation-duration: .3s
+        }
+
+        .Toastify__slide-exit--top-right,
+        .Toastify__slide-exit--bottom-right {
+            animation-name: Toastify__slideOutRight;
+            animation-timing-function: ease-in;
+            animation-duration: .3s
+        }
+
+        .Toastify__slide-exit--top-center {
+            animation-name: Toastify__slideOutUp;
+            animation-timing-function: ease-in;
+            animation-duration: .3s
+        }
+
+        .Toastify__slide-exit--bottom-center {
+            animation-name: Toastify__slideOutDown;
+            animation-timing-function: ease-in;
+            animation-duration: .3s
+        }
+
+        @keyframes Toastify__spin {
+            0% {
+                transform: rotate(0)
+            }
+
+            to {
+                transform: rotate(360deg)
+            }
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="712a4b59f50e0aea.css" data-precedence="next">
+    <link rel="stylesheet" href="d781385766f6e355.css" data-precedence="next">
+    <meta name="next-size-adjust" content="">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="32x32">
+    <link rel="icon" href="16px1.png" sizes="16x16" type="image/png">
+    <link rel="icon" href="24px1.png" sizes="24x24" type="image/png">
+    <link rel="icon" href="32px1.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="128px1.png" sizes="128x128" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="57x57" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="60x60" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="72x72" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="76x76" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="114x114" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="120x120" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="144x144" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="152x152" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="180x180" type="image/png">
+    <link rel="apple-touch-icon" href="https://app.onyx.org/128px1.png" sizes="192x192" type="image/png">
+    <style type="text/css" data-styled-jsx="">
+        .hamburger-icon.jsx-71c6f063cd94bdb8 .hamburger-line {
+            transition: transform 200ms ease, opacity 200ms ease;
+            transform-box: fill-box;
+            transform-origin: center
+        }
+
+        .hamburger-icon.jsx-71c6f063cd94bdb8 .top {
+            transform: translatey(0)rotate(0deg)
+        }
+
+        .hamburger-icon.jsx-71c6f063cd94bdb8 .middle {
+            opacity: 1;
+            transform: translatey(0)rotate(0deg)
+        }
+
+        .hamburger-icon.jsx-71c6f063cd94bdb8 .bottom {
+            transform: translatey(0)rotate(0deg)
+        }
+
+        .hamburger-icon.open.jsx-71c6f063cd94bdb8 .top {
+            transform: translatey(5px)rotate(45deg)
+        }
+
+        .hamburger-icon.open.jsx-71c6f063cd94bdb8 .middle {
+            opacity: 0
+        }
+
+        .hamburger-icon.open.jsx-71c6f063cd94bdb8 .bottom {
+            transform: translatey(-5px)rotate(-45deg)
+        }
+    </style>
+    <script
+        data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["ens-vkhawlthqkco", "next-route-announcer"])</script>
+</head>
+
+<body class="__variable_f367f3 __variable_9a8899 antialiased font-sans"
+    style="font-family: Inter, system-ui, sans-serif; overflow: unset;">
+    <div hidden=""><!--$--><!--/$--></div>
+    <div class="lg:hidden relative z-[50]">
+        <div class="px-4 pt-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center justify-between "><a class="flex items-center gap-2 cursor-pointer"
+                        target="_blank" rel="noreferrer" aria-label="Onyx Protocol" href="#"><img
+                            alt="Onyx Protocol" loading="lazy" width="85" height="24" decoding="async" data-nimg="1"
+                            class="" style="color:transparent" srcset="logo-onyx-1.svg 1x, logo-onyx.svg 2x"
+                            src="logo-onyx.svg"></a></div>
+                <div class="flex items-center gap-2"><button
+                        class="group relative flex flex-col justify-center items-start gap-2 h-11 px-3 py-2.5 rounded-[1000px] bg-primary cursor-pointer outline-none overflow-hidden transition-all duration-300 ease-out hover:scale-[1.02] hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98] before:absolute before:inset-0 before:bg-gradient-to-r before:from-white/0 before:via-white/15 before:to-white/0 before:translate-x-[-100%] before:transition-transform before:duration-500 hover:before:translate-x-[100%]"
+                        aria-label="Connect Wallet">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-white/5 via-white/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-[1000px]">
+                        </div>
+                        <div class="flex justify-between items-center w-full relative z-10">
+                            <div class="flex items-center gap-2">
+                                <div class="relative"><img alt="Wallet" loading="lazy" width="20" height="20"
+                                        decoding="async" data-nimg="1"
+                                        class="text-button-text transition-all duration-300 group-hover:scale-105 group-hover:rotate-1 group-hover:drop-shadow-sm max-w-[16px] md:max-w-none"
+                                        style="color:transparent" srcset="wallet.svg 1x, wallet-1.svg 2x"
+                                        src="wallet-1.svg">
+                                    <div
+                                        class="gettobutton absolute inset-0 bg-white/20 rounded-full blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                    </div>
+                                </div><span
+                                    class="gettobutton text-button-text text-[14px] md:text-[16px] font-medium leading-6 [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] transition-all duration-300 group-hover:tracking-wide">Connect
+                                    Wallet</span>
+                            </div>
+                            <div class="relative"><img alt="Connect" loading="lazy" width="20" height="20"
+                                    decoding="async" data-nimg="1"
+                                    class="text-button-text transition-all duration-300 group-hover:scale-105 group-hover:translate-x-0.5 group-hover:drop-shadow-sm max-w-[16px] md:max-w-none"
+                                    style="color:transparent" srcset="arrow_up-1.svg 1x, arrow_up.svg 2x"
+                                    src="arrow_up.svg">
+                                <div
+                                    class="absolute inset-0 bg-white/20 rounded-full blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="absolute inset-0 rounded-[1000px] bg-gradient-to-r from-white/20 via-white/30 to-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-sm">
+                        </div>
+                    </button>
+                    <div
+                        class="flex items-center justify-center w-[44px] h-[44px] rounded-full border border-bg-boxes-stroke bg-bg-boxes flex-shrink-0">
+                        <button class="p-2 rounded-full outline-none" aria-label="Toggle menu"
+                            aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+                                class="jsx-71c6f063cd94bdb8 hamburger-icon  ">
+                                <line x1="2.2915" y1="4.791" x2="17.7085" y2="4.791" stroke="#808080" stroke-width="1.5"
+                                    stroke-linecap="square" class="jsx-71c6f063cd94bdb8 hamburger-line top"></line>
+                                <line x1="2.2915" y1="10" x2="17.7085" y2="10" stroke="#808080" stroke-width="1.5"
+                                    stroke-linecap="square" class="jsx-71c6f063cd94bdb8 hamburger-line middle"></line>
+                                <line x1="2.2915" y1="15.208" x2="17.7085" y2="15.208" stroke="#808080"
+                                    stroke-width="1.5" stroke-linecap="square"
+                                    class="jsx-71c6f063cd94bdb8 hamburger-line bottom"></line>
+                            </svg></button></div>
+                </div>
+            </div>
+            <div class="w-full h-[1px] bg-bg-boxes mb-[25px] mt-[16px]"></div>
+        </div>
+    </div>
+    <aside aria-label="Sidebar navigation"
+        class="hidden lg:block fixed left-0 top-0 w-[304px] shrink-0 border-r bg-[#141414] border-border-primary h-screen overflow-y-auto">
+        <div class="pt-6 px-3 flex min-h-screen flex-col">
+            <div class="flex items-center justify-between "><a class="flex items-center gap-2 cursor-pointer"
+                    target="_blank" rel="noreferrer" aria-label="Onyx Protocol" href="https://onyx.org/"><img
+                        alt="Onyx Protocol" loading="lazy" width="85" height="24" decoding="async" data-nimg="1"
+                        class="ml-3" style="color:transparent" srcset="logo-onyx-1.svg 1x, logo-onyx.svg 2x"
+                        src="logo-onyx.svg"></a>
+                <div class="flex items-center gap-2" aria-label="XCN price and change"><span
+                        class="text-secondary text-[14px] leading-5 font-medium">--</span><span
+                        class="px-2 py-[2px] rounded-full text-[12px] leading-4 font-medium [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] bg-success/20 text-success"
+                        aria-label="XCN 24h change">--</span></div>
+            </div>
+            <div class="mt-5"></div><button
+                class="group relative flex flex-col justify-center items-start gap-2 h-11 px-3 py-2.5 rounded-[1000px] bg-primary cursor-pointer outline-none overflow-hidden transition-all duration-300 ease-out hover:scale-[1.02] hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98] before:absolute before:inset-0 before:bg-gradient-to-r before:from-white/0 before:via-white/15 before:to-white/0 before:translate-x-[-100%] before:transition-transform before:duration-500 hover:before:translate-x-[100%]"
+                aria-label="Connect Wallet">
+                <div
+                    class="absolute inset-0 bg-gradient-to-r from-white/5 via-white/10 to-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-[1000px]">
+                </div>
+                <div class="flex justify-between items-center w-full relative z-10">
+                    <div class="flex items-center gap-2">
+                        <div class="relative"><img alt="Wallet" loading="lazy" width="20" height="20" decoding="async"
+                                data-nimg="1"
+                                class="text-button-text transition-all duration-300 group-hover:scale-105 group-hover:rotate-1 group-hover:drop-shadow-sm max-w-[16px] md:max-w-none"
+                                style="color:transparent" srcset="wallet.svg 1x, wallet-1.svg 2x" src="wallet-1.svg">
+                            <div
+                                class="gettobutton absolute inset-0 bg-white/20 rounded-full blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            </div>
+                        </div><span
+                            class="gettobutton text-button-text text-[14px] md:text-[16px] font-medium leading-6 [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] transition-all duration-300 group-hover:tracking-wide">Connect
+                            Wallet</span>
+                    </div>
+                    <div class="relative"><img alt="Connect" loading="lazy" width="20" height="20" decoding="async"
+                            data-nimg="1"
+                            class="text-button-text transition-all duration-300 group-hover:scale-105 group-hover:translate-x-0.5 group-hover:drop-shadow-sm max-w-[16px] md:max-w-none"
+                            style="color:transparent" srcset="arrow_up-1.svg 1x, arrow_up.svg 2x" src="arrow_up.svg">
+                        <div
+                            class="absolute inset-0 bg-white/20 rounded-full blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="absolute inset-0 rounded-[1000px] bg-gradient-to-r from-white/20 via-white/30 to-white/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur-sm">
+                </div>
+            </button>
+            <nav class="flex flex-col gap-1 mt-5" aria-label="Primary">
+                <div><button type="button"
+                        class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none   "
+                        aria-label="Staking" aria-expanded="false">
+                        <div class="flex items-center gap-3"><span aria-hidden="true"
+                                class="inline-block w-5 h-5 shrink-0 bg-primary group-hover:bg-primary"
+                                style="-webkit-mask-image:url(&quot;stake.ed78100d.svg&quot;);mask-image:url(&quot;stake.ed78100d.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                                class="gettobutton text-[16px] leading-6 font-medium text-primary group-hover:text-primary">Staking</span>
+                        </div><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                            class="transition-transform duration-200 shrink-0 rotate-0" aria-hidden="true">
+                            <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path>
+                        </svg>
+                        <div class="flex items-center gap-2"></div>
+                    </button></div><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent  "
+                    aria-label="History">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;history.eb7854af.svg&quot;);mask-image:url(&quot;history.eb7854af.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">History</span>
+                    </div>
+                    <div class="flex items-center gap-2"></div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent  "
+                    aria-label="Swap">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;swap.356d4952.svg&quot;);mask-image:url(&quot;swap.356d4952.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Swap</span>
+                    </div>
+                    <div class="flex items-center gap-2"></div>
+                </a>
+                <div><button type="button"
+                        class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent "
+                        aria-label="Bridge" aria-expanded="false">
+                        <div class="flex items-center gap-3"><span aria-hidden="true"
+                                class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                                style="-webkit-mask-image:url(&quot;bridge.dfca7adc.svg&quot;);mask-image:url(&quot;bridge.dfca7adc.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                                class="gettobutton text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Bridge</span>
+                        </div><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                            class="transition-transform duration-200 shrink-0 rotate-0" aria-hidden="true">
+                            <path d="M6 4L10 8L6 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round"></path>
+                        </svg>
+                        <div class="flex items-center gap-2"></div>
+                    </button></div><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent  "
+                    aria-label="Farm" >
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;farm.29596ce4.svg&quot;);mask-image:url(&quot;farm.29596ce4.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Farm</span>
+                    </div>
+                    <div class="flex items-center gap-2"></div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent  "
+                    aria-label="Governance" >
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;governance.dd182df6.svg&quot;);mask-image:url(&quot;governance.dd182df6.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Governance</span>
+                    </div>
+                    <div class="flex items-center gap-2"></div>
+                </a><a target="_blank" rel="noreferrer"
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent "
+                    aria-label="AI Agent" href="wallet.html">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;ai-agent.47e5dca0.svg&quot;);mask-image:url(&quot;ai-agent.47e5dca0.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Connect Manually</span></div>
+                    <div class="flex items-center gap-2"><span
+                            class="inline-flex px-[8px] py-[2px] justify-center items-center gap-[8px] rounded-full text-[12px] font-medium leading-[16px] [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] backdrop-blur-[10px] bg-[#141D16] text-[#0CCD32] ">New</span>
+                    </div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none  hover:bg-transparent  "
+                    aria-label="Points" href="#">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary group-hover:bg-primary"
+                            style="-webkit-mask-image:url(&quot;points.155e62c7.svg&quot;);mask-image:url(&quot;points.155e62c7.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="text-[16px] leading-6 font-medium text-secondary group-hover:text-primary">Points</span>
+                    </div>
+                    <div class="flex items-center gap-2"></div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none opacity-50 cursor-default   pointer-events-none"
+                    aria-label="Card" >
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary "
+                            style="-webkit-mask-image:url(&quot;card.02da6345.svg&quot;);mask-image:url(&quot;card.02da6345.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary ">Card</span></div>
+                    <div class="flex items-center gap-2"><span
+                            class="inline-flex px-[8px] py-[2px] justify-center items-center gap-[8px] rounded-full text-[12px] font-medium leading-[16px] [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] backdrop-blur-[10px] bg-bg-boxes text-secondary ">Soon</span>
+                    </div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none opacity-50 cursor-default   pointer-events-none"
+                    aria-label="Payments" href="#">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary "
+                            style="-webkit-mask-image:url(&quot;payments.7cf0ab0a.svg&quot;);mask-image:url(&quot;payments.7cf0ab0a.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="gettobutton text-[16px] leading-6 font-medium text-secondary ">Payments</span></div>
+                    <div class="flex items-center gap-2"><span
+                            class="inline-flex px-[8px] py-[2px] justify-center items-center gap-[8px] rounded-full text-[12px] font-medium leading-[16px] [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] backdrop-blur-[10px] bg-bg-boxes text-secondary ">Soon</span>
+                    </div>
+                </a><a
+                    class="group flex items-center justify-between w-full relative gap-3 rounded-full px-0 md:px-3 py-2 cursor-pointer outline-none select-none opacity-50 cursor-default   pointer-events-none"
+                    aria-label="Enterprise" href="#">
+                    <div class="flex items-center gap-3"><span aria-hidden="true"
+                            class="inline-block w-5 h-5 shrink-0 bg-secondary "
+                            style="-webkit-mask-image:url(&quot;enterprise.c47d9129.svg&quot;);mask-image:url(&quot;enterprise.c47d9129.svg&quot;);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-position:center;mask-position:center"></span><span
+                            class="text-[16px] leading-6 font-medium text-secondary ">Enterprise</span></div>
+                    <div class="flex items-center gap-2"><span
+                            class="inline-flex px-[8px] py-[2px] justify-center items-center gap-[8px] rounded-full text-[12px] font-medium leading-[16px] [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] backdrop-blur-[10px] bg-bg-boxes text-secondary ">Soon</span>
+                    </div>
+                </a>
+            </nav>
+            <div class="mt-auto -ml-3 pl-6 pr-3 mb-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-3 "><a target="_blank" rel="noreferrer"
+                            class="cursor-pointer transition-all duration-200 hover:scale-110 hover:brightness-0 hover:invert active:scale-95 "
+                            aria-label="Follow us on Medium" ><img alt="Medium"
+                                loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                style="color:transparent" srcset="Medium-1.svg 1x, Medium.svg 2x"
+                                src="Medium.svg"></a><a target="_blank" rel="noreferrer"
+                            class="cursor-pointer transition-all duration-200 hover:scale-110 hover:brightness-0 hover:invert active:scale-95 "
+                            aria-label="Join our Telegram channel" href="#"><img alt="Telegram"
+                                loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                style="color:transparent" srcset="Telegram-1.svg 1x, Telegram.svg 2x"
+                                src="Telegram.svg"></a><a target="_blank" rel="noreferrer"
+                            class="cursor-pointer transition-all duration-200 hover:scale-110 hover:brightness-0 hover:invert active:scale-95 "
+                            aria-label="Follow us on X/Twitter" href="#"><img
+                                alt="Twitter" loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                style="color:transparent" srcset="Twitter.svg 1x, Twitter-1.svg 2x"
+                                src="Twitter-1.svg"></a><a target="_blank" rel="noreferrer"
+                            class="cursor-pointer transition-all duration-200 hover:scale-110 hover:brightness-0 hover:invert active:scale-95 "
+                            aria-label="View our GitHub repositories" href="#"><img
+                                alt="GitHub" loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                style="color:transparent" srcset="Github-1.svg 1x, Github.svg 2x" src="Github.svg"></a>
+                    </div>
+                    <div class="relative "><button class="flex items-center cursor-pointer group"><img alt="ENG"
+                                loading="lazy" width="14" height="14" decoding="async" data-nimg="1"
+                                style="color:transparent" srcset="US-1.svg 1x, US.svg 2x" src="US.svg"><span
+                                class="text-secondary group-hover:text-primary text-[14px] leading-5 font-normal ml-2 transition-colors duration-200">ENG</span>
+                            <div class="ml-1" style="transform: none;"><img alt="Select language" loading="lazy"
+                                    width="20" height="20" decoding="async" data-nimg="1"
+                                    class="opacity-60 group-hover:opacity-100 group-hover:brightness-150 transition-all duration-200"
+                                    style="color:transparent" srcset="arrow-down-1.svg 1x, arrow-down.svg 2x"
+                                    src="arrow-down.svg"></div>
+                        </button></div>
+                </div>
+                <div class="mt-3 flex items-center justify-between"><span
+                        class="text-secondary text-[14px] leading-5 font-normal">Last Block:</span><a
+                        href="#" target="_blank" rel="noopener noreferrer"
+                        class="group flex items-center gap-2 text-secondary no-underline hover:text-neutral-200 transition-colors font-sans text-sm font-medium leading-5 underline-offset-auto "><span>24756949</span><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            class="transition-colors">
+                            <path
+                                d="M15.2083 11.6667V16.875H3.125V4.79167H7.70833M11.4583 3.125H16.875M16.875 3.125V8.54167M16.875 3.125L9.16667 10.8333"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="square"></path>
+                        </svg></a></div>
+                <div class="w-full h-[1px] bg-bg-boxes mb-4 mt-4"></div>
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-2"><a href="#"
+                            class="text-secondary hover:text-neutral-200 transition-colors text-[14px] leading-5 font-normal cursor-pointer "><span
+                                class="text-secondary hover:text-neutral-200 transition-colors text-[14px] leading-5 font-normal">Terms</span></a><img
+                            alt="" aria-hidden="true" loading="lazy" width="2" height="2" decoding="async" data-nimg="1"
+                            class="text-secondary" style="color:transparent" srcset="dot-separator.svg 1x"
+                            src="dot-separator.svg"><a href="#"
+                            class="text-secondary hover:text-neutral-200 transition-colors text-[14px] leading-5 font-normal cursor-pointer ">Disclosures</a>
+                    </div><a href="#" target="_blank" rel="noopener noreferrer"
+                        class="group flex items-center gap-2 text-secondary no-underline hover:text-neutral-200 transition-colors font-sans text-sm font-medium leading-5 underline-offset-auto "><span>Docs</span><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"
+                            class="transition-colors">
+                            <path
+                                d="M15.2083 11.6667V16.875H3.125V4.79167H7.70833M11.4583 3.125H16.875M16.875 3.125V8.54167M16.875 3.125L9.16667 10.8333"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="square"></path>
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <div class="pb-20 lg:pb-0">
+        <div class="min-h-screen">
+            <main class="lg:ml-[304px] h-screen lg:p-6">
+                <div class="px-0 md:px-4 lg:px-0 pt-[48px] lg:pt-[40px]">
+                    <div
+                        class="flex gap-[15px] overflow-x-auto overflow-y-hidden scrollbar-hide md:grid md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-5 md:overflow-visible">
+                        <div
+                            class="flex w-[280px] md:w-full min-w-[120px] h-[128px] p-[16px] flex-col justify-end items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] shrink-0 md:shrink ml-4 md:ml-0">
+                            <div class="flex items-center mb-2"><img alt="Staking APR" loading="lazy" width="20"
+                                    height="20" decoding="async" data-nimg="1" class="" style="color:transparent"
+                                    srcset="trade-1.svg 1x, trade.svg 2x" src="trade.svg"></div>
+                            <div
+                                class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                26.84%</div>
+                            <div
+                                class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                Staking APR</div>
+                        </div>
+                        <div
+                            class="flex w-[280px] md:w-full min-w-[120px] h-[128px] p-[16px] flex-col justify-end items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] shrink-0 md:shrink undefined">
+                            <div class="flex items-center mb-2"><img alt="Daily Emission" loading="lazy" width="20"
+                                    height="20" decoding="async" data-nimg="1" class="" style="color:transparent"
+                                    srcset="daily_emission.svg 1x, daily_emission-1.svg 2x" src="daily_emission-1.svg">
+                            </div>
+                            <div
+                                class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                5.04M</div>
+                            <div
+                                class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                Daily Emission</div>
+                        </div>
+                        <div
+                            class="flex w-[280px] md:w-full min-w-[120px] h-[128px] p-[16px] flex-col justify-end items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] shrink-0 md:shrink undefined">
+                            <div class="flex items-center mb-2"><img alt="Total Staked" loading="lazy" width="20"
+                                    height="20" decoding="async" data-nimg="1" class="opacity-60"
+                                    style="color:transparent" srcset="stake.svg 1x, stake-1.svg 2x" src="stake-1.svg">
+                            </div>
+                            <div
+                                class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                6.09B</div>
+                            <div
+                                class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                Total Staked</div>
+                        </div>
+                        <div
+                            class="flex w-[280px] md:w-full min-w-[120px] h-[128px] p-[16px] flex-col justify-end items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] shrink-0 md:shrink undefined">
+                            <div class="flex items-center mb-2"><img alt="Total Treasury" loading="lazy" width="20"
+                                    height="20" decoding="async" data-nimg="1" class="" style="color:transparent"
+                                    srcset="bank-1.svg 1x, bank.svg 2x" src="bank.svg"></div>
+                            <div
+                                class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                1.29B</div>
+                            <div
+                                class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                Total Treasury</div>
+                        </div>
+                        <div
+                            class="flex w-[280px] md:w-full min-w-[120px] h-[128px] p-[16px] flex-col justify-end items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] shrink-0 md:shrink mr-4 md:mr-0">
+                            <div class="flex items-center mb-2"><img alt="Points APR" loading="lazy" width="20"
+                                    height="20" decoding="async" data-nimg="1" class="" style="color:transparent"
+                                    srcset="points-1.svg 1x, points.svg 2x" src="points.svg"></div>
+                            <div
+                                class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                29.96%</div>
+                            <div
+                                class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                Points APR</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[1px] bg-bg-boxes mt-[24px] mb-[25px] hidden md:block"></div>
+                <div class="flex flex-col 2xl:flex-row gap-[24px] lg:gap-4 px-4 lg:px-0">
+                    <div class="w-full h-[1px] bg-bg-boxes mt-[24px] mb-[25px] block md:hidden"></div>
+                    <div class="flex-1 flex flex-col">
+                        <h2 class="text-primary text-[24px] font-medium leading-[32px] mb-[4px]">Staking</h2>
+                        <p class="text-secondary text-[14px] leading-[20px] mb-[16px] md:mb-[24px]">Stake or withdraw
+                            your tokens</p>
+                        <div class="flex-1">
+                            <div
+                                class="flex w-full h-full flex-col py-4 items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414]">
+                                <div class="flex flex-col md:flex-row md:justify-between md:items-start w-full px-4">
+                                    <div
+                                        class="flex flex-wrap md:flex-nowrap items-center justify-between md:flex-col md:items-start">
+                                        <h3
+                                            class="text-[#E6E6E6] text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                            Amount</h3>
+                                        <div
+                                            class="text-[#808080] text-[14px] font-normal leading-[20px] mt-0 md:mt-0 [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">
+                                            Available Balance: <!-- --> <span
+                                                class="text-[#E6E6E6] font-medium inline-flex items-center">0.00</span>
+                                        </div>
+                                    </div>
+                                    <div class="mt-4 md:mt-0 w-full md:w-auto">
+                                        <div
+                                            class="relative inline-flex w-full items-start rounded-full border border-[#292929] bg-[#1B1B1B]">
+                                            <div class="absolute top-[-1px] left-0 h-[42px] right-0 bottom-0 rounded-full bg-[#1b1b1b] border border-[#292929] shadow-lg transition-all duration-300 ease-out opacity-100"
+                                                style="width: 275px; transform: translateX(-1px);"></div><button
+                                                class="gettobutton relative z-10 flex px-4 py-[10px] flex-row justify-center items-center w-auto flex-grow gap-2 rounded-full text-[14px] leading-[20px] transition-all duration-300 ease-out cursor-pointer hover:scale-105 text-[#E6E6E6] font-medium [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]"><img
+                                                    alt="" loading="lazy" width="20" height="20" decoding="async"
+                                                    data-nimg="1"
+                                                    class="gettobutton transition-all duration-300 ease-out opacity-100 scale-110"
+                                                    style="color:transparent" srcset="stake.svg 1x, stake-1.svg 2x"
+                                                    src="stake-1.svg"><span
+                                                    class="gettobutton transition-all duration-300 ease-out">Stake</span></button><button
+                                                class="gettobutton relative z-10 flex px-4 py-[10px] flex-row justify-center items-center w-auto flex-grow gap-2 rounded-full text-[14px] leading-[20px] transition-all duration-300 ease-out cursor-pointer hover:scale-105 text-[#808080] font-normal hover:text-[#B0B0B0] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]"><img
+                                                    alt="" loading="lazy" width="20" height="20" decoding="async"
+                                                    data-nimg="1"
+                                                    class="gettobutton transition-all duration-300 ease-out opacity-60 scale-100 hover:opacity-80 hover:scale-105"
+                                                    style="color:transparent"
+                                                    srcset="withdraw-1.svg 1x, withdraw.svg 2x" src="withdraw.svg"><span
+                                                    class="gettobutton transition-all duration-300 ease-out">Withdraw</span></button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="w-full h-[1px] bg-bg-boxes mt-[16px] mb-[17px] md:my-4"></div>
+                                <div class="px-4 w-full">
+                                    <div
+                                        class="flex p-4 w-full flex-col items-start gap-2 self-stretch rounded-[8px] border border-[#292929] bg-[#1B1B1B] undefined">
+                                        <div class="flex justify-between items-center w-full"><input type="text"
+                                                class="bg-transparent border-none outline-none text-[20px] font-medium leading-[28px] placeholder-[#808080] w-full text-[#808080] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]"
+                                                placeholder="0.00" value="">
+                                            <div class="flex gap-1"><button
+                                                    class="flex cursor-pointer px-2 py-2 flex-col justify-center items-center gap-2 rounded-full border border-[#292929] bg-[#1B1B1B] text-[#808080] text-[12px] font-medium leading-[16px] hover:text-[#E6E6E6] hover:border-[#636363] transition-colors duration-200  [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0%</button><button
+                                                    class="flex cursor-pointer px-2 py-2 flex-col justify-center items-center gap-2 rounded-full border border-[#292929] bg-[#1B1B1B] text-[#808080] text-[12px] font-medium leading-[16px] hover:text-[#E6E6E6] hover:border-[#636363] transition-colors duration-200 hidden md:flex [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">25%</button><button
+                                                    class="flex cursor-pointer px-2 py-2 flex-col justify-center items-center gap-2 rounded-full border border-[#292929] bg-[#1B1B1B] text-[#808080] text-[12px] font-medium leading-[16px] hover:text-[#E6E6E6] hover:border-[#636363] transition-colors duration-200  [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">50%</button><button
+                                                    class="flex cursor-pointer px-2 py-2 flex-col justify-center items-center gap-2 rounded-full border border-[#292929] bg-[#1B1B1B] text-[#808080] text-[12px] font-medium leading-[16px] hover:text-[#E6E6E6] hover:border-[#636363] transition-colors duration-200 hidden md:flex [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">75%</button><button
+                                                    class="flex cursor-pointer px-2 py-2 flex-col justify-center items-center gap-2 rounded-full border border-[#292929] bg-[#1B1B1B] text-[#808080] text-[12px] font-medium leading-[16px] hover:text-[#E6E6E6] hover:border-[#636363] transition-colors duration-200  [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Max</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-3 w-full mt-4 px-4">
+                                    <div class="flex justify-between items-center w-full"><span
+                                            class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Estimated
+                                            Daily Earnings:</span><span
+                                            class="text-[#E6E6E6] text-[14px] font-medium leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off] inline-flex items-center">0.00
+                                            XCN</span></div>
+                                    <div class="flex justify-between items-center w-full"><span
+                                            class="text-[#808080] text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Staking
+                                            APR:</span><span
+                                            class="text-[#E6E6E6] text-[14px] font-medium leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off] inline-flex items-center">26.84%</span>
+                                    </div>
+                                </div>
+                                <div class="w-full h-[1px] bg-bg-boxes mt-4 md:mt-8 mb-[17px]"></div>
+                                <div class="px-4 w-full"><button type="button" disabled=""
+                                        class="group relative flex items-center justify-center gap-2 w-full h-10 px-6 py-2.5 rounded-full bg-primary outline-none cursor-not-allowed opacity-30 overflow-hidden transition-all duration-300 ease-out    "
+                                        aria-label="Connect Wallet">
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/10 to-white/0 opacity-0 transition-opacity duration-300 rounded-full ">
+                                        </div>
+                                        <div
+                                            class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] transition-transform duration-700 ease-out rounded-full ">
+                                        </div>
+                                        <div class="gettobutton relative z-10 flex items-center gap-2">
+                                            <div class="gettobutton relative"><img alt="" aria-hidden="true" loading="lazy"
+                                                    width="20" height="20" decoding="async" data-nimg="1"
+                                                    class="gettobutton transition-all duration-300 ease-out   brightness-0"
+                                                    style="color: transparent;" srcset="stake.svg 1x, stake-1.svg 2x"
+                                                    src="stake-1.svg"></div><span
+                                                class="gettobutton text-center text-[14px] leading-5 font-medium [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] text-button-text transition-all duration-300 ease-out  ">Claim Airdrop</span>
+                                        </div>
+                                        <div
+                                            class="absolute inset-0 rounded-full bg-gradient-to-r from-white/20 via-white/30 to-white/20 opacity-0 transition-opacity duration-300 blur-sm ">
+                                        </div>
+                                    </button></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 flex flex-col">
+                        <h2 class="text-primary text-[24px] font-medium leading-[32px] mb-[4px]">Staked Tokens</h2>
+                        <p class="text-secondary text-[14px] leading-[20px] mb-[16px] md:mb-[24px]">View and claim your
+                            staking rewards</p>
+                        <div class="flex-1">
+                            <div
+                                class="flex w-full h-full flex-col items-start rounded-[8px] border border-border-primary bg-[#141414]">
+                                <div class="hidden md:flex w-full h-full">
+                                    <div class="flex flex-col w-[40%] border-r border-stroke-lines">
+                                        <div class="
+                flex 
+                flex-1
+                flex-col 
+                justify-center
+                items-start 
+                gap-2 
+                p-4
+                border-b border-stroke-lines
+            ">
+                                            <div class="flex justify-between items-center gap-2 w-full"><img alt=""
+                                                    loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                                    class="flex-shrink-0 opacity-60" style="color:transparent"
+                                                    srcset="stake.svg 1x, stake-1.svg 2x" src="stake-1.svg"></div>
+                                            <div class="flex flex-col items-start gap-0"><span
+                                                    class="text-text-primary text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                    XCN</span><span
+                                                    class="text-text-secondary text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Your
+                                                    Staked Tokens</span></div>
+                                        </div>
+                                        <div class="
+                flex 
+                flex-1
+                flex-col 
+                justify-center
+                items-start 
+                gap-2 
+                p-4
+                border-b border-stroke-lines
+            ">
+                                            <div class="flex justify-between items-center gap-2 w-full"><img alt=""
+                                                    loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                                    class="flex-shrink-0 opacity-60" style="color:transparent"
+                                                    srcset="24-1.svg 1x, 24.svg 2x" src="24.svg"></div>
+                                            <div class="flex flex-col items-start gap-0"><span
+                                                    class="text-text-primary text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                    XCN</span><span
+                                                    class="text-text-secondary text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Est.
+                                                    Daily Earnings</span></div>
+                                        </div>
+                                        <div class="
+                flex 
+                flex-1
+                flex-col 
+                justify-center
+                items-start 
+                gap-2 
+                p-4
+                
+            ">
+                                            <div class="flex justify-between items-center gap-2 w-full"><img alt=""
+                                                    loading="lazy" width="20" height="20" decoding="async" data-nimg="1"
+                                                    class="flex-shrink-0 opacity-60" style="color:transparent"
+                                                    srcset="claim-1.svg 1x, claim.svg 2x" src="claim.svg"></div>
+                                            <div class="flex flex-col items-start gap-0"><span
+                                                    class="text-text-primary text-[20px] font-medium leading-[28px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                    XCN</span><span
+                                                    class="text-text-secondary text-[14px] font-normal leading-[20px] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">To
+                                                    Claim</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col w-[60%] p-4 justify-between">
+                                        <div class="flex-1 ">
+                                            <div class="flex flex-col pt-4 items-center justify-between h-full "><img
+                                                    alt="Onyx Logo Shadow" loading="lazy" width="136" height="140"
+                                                    decoding="async" data-nimg="1" style="color:transparent"
+                                                    srcset="onyx_logo_shadow.svg 1x, onyx_logo_shadow-1.svg 2x"
+                                                    src="onyx_logo_shadow-1.svg">
+                                                <div class="flex flex-col items-center gap-6">
+                                                    <div class="flex flex-col items-center gap-0">
+                                                        <h3
+                                                            class="text-primary text-[20px] font-medium leading-[28px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] text-center">
+                                                            Connect Wallet</h3>
+                                                        <div
+                                                            class="text-secondary text-[14px] font-normal leading-[20px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] text-center">
+                                                            Connect your wallet to<br>see your staking data</div>
+                                                    </div>
+                                                </div><button type="button"
+                                                    class="group relative flex items-center justify-center gap-2 w-full h-10 px-6 py-2.5 rounded-full bg-primary outline-none cursor-pointer overflow-hidden transition-all duration-300 ease-out hover:scale-[1.02] hover:shadow-lg hover:shadow-primary/20 active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-bg-primary w-full"
+                                                    aria-label="Connect Wallet">
+                                                    <div
+                                                        class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/10 to-white/0 opacity-0 transition-opacity duration-300 rounded-full group-hover:opacity-100">
+                                                    </div>
+                                                    <div
+                                                        class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] transition-transform duration-700 ease-out rounded-full group-hover:translate-x-[100%]">
+                                                    </div>
+                                                    <div class="relative z-10 flex items-center gap-2">
+                                                        <div class="gettobutton relative"><img alt="" aria-hidden="true"
+                                                                loading="lazy" width="20" height="20" decoding="async"
+                                                                data-nimg="1"
+                                                                class="gettobutton transition-all duration-300 ease-out group-hover:scale-110 group-hover:rotate-2 group-active:scale-95 brightness-0"
+                                                                style="color: transparent;"
+                                                                srcset="wallet.svg 1x, wallet-1.svg 2x"
+                                                                src="wallet-1.svg"></div><span
+                                                            class="gettobutton text-center text-[14px] leading-5 font-medium [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off] text-button-text transition-all duration-300 ease-out group-hover:tracking-wide ">Connect
+                                                            Wallet</span>
+                                                    </div>
+                                                    <div
+                                                        class="absolute inset-0 rounded-full bg-gradient-to-r from-white/20 via-white/30 to-white/20 opacity-0 transition-opacity duration-300 blur-sm group-hover:opacity-100">
+                                                    </div>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex md:hidden w-full flex-col">
+                                    <div class="flex flex-col px-4 py-4">
+                                        <div class="flex items-center justify-between mb-4">
+                                            <div class="flex items-center"><img alt="Your Staked Tokens" loading="lazy"
+                                                    width="20" height="20" decoding="async" data-nimg="1"
+                                                    style="color:transparent" srcset="stake.svg 1x, stake-1.svg 2x"
+                                                    src="stake-1.svg"><span
+                                                    class="ml-2 text-[14px] font-normal leading-5 [color:#808080] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Your
+                                                    Staked Tokens</span></div><span
+                                                class="text-[16px] font-medium leading-6 [color:#E6E6E6] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                XCN</span>
+                                        </div>
+                                        <div class="flex items-center justify-between mb-4">
+                                            <div class="flex items-center"><img alt="Est. Daily Earnings" loading="lazy"
+                                                    width="20" height="20" decoding="async" data-nimg="1"
+                                                    style="color:transparent" srcset="24-1.svg 1x, 24.svg 2x"
+                                                    src="24.svg"><span
+                                                    class="ml-2 text-[14px] font-normal leading-5 [color:#808080] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Est.
+                                                    Daily Earnings</span></div><span
+                                                class="text-[16px] font-medium leading-6 [color:#E6E6E6] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                XCN</span>
+                                        </div>
+                                        <div class="flex items-center justify-between ">
+                                            <div class="flex items-center"><img alt="To Claim" loading="lazy" width="20"
+                                                    height="20" decoding="async" data-nimg="1" style="color:transparent"
+                                                    srcset="claim-1.svg 1x, claim.svg 2x" src="claim.svg"><span
+                                                    class="ml-2 text-[14px] font-normal leading-5 [color:#808080] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">To
+                                                    Claim</span></div><span
+                                                class="text-[16px] font-medium leading-6 [color:#E6E6E6] [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">0.00
+                                                XCN</span>
+                                        </div>
+                                    </div>
+                                    <div class="w-full h-[1px] bg-bg-boxes "></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[1px] bg-bg-boxes mt-[24px] mb-[25px]"></div>
+                <div class="px-4 lg:px-0 pb-[46px]">
+                    <h2 class="text-primary text-[24px] leading-[32px] mb-[4px]">Staking History</h2>
+                    <p class="text-secondary text-[14px] leading-[20px] mb-[16px] md:mb-[24px]">History of your staking
+                        activity</p>
+                    <div class="w-full">
+                        <div class="hidden md:block">
+                            <div class="overflow-x-auto custom-scrollbar">
+                                <div
+                                    class="flex flex-col items-start rounded-[8px] border border-[#1F1F1F] bg-[#141414] min-w-fit w-full min-w-[800px]">
+                                    <div class="flex py-[10px] px-[16px] items-center self-stretch rounded-t-[8px] border-b border-[#1F1F1F] gap-[24px] "
+                                        style="background-color:#141414">
+                                        <div class="flex items-center gap-1 w-[120px]" role="button" tabindex="0"
+                                            aria-label="Sort by Type"><span
+                                                class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Type</span><svg
+                                                width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                                <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                                <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                            </svg></div>
+                                        <div class="flex items-center gap-1 w-[120px]" role="button" tabindex="0"
+                                            aria-label="Sort by Txn Hash"><span
+                                                class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Txn
+                                                Hash</span><svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                                <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                                <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                            </svg></div>
+                                        <div class="flex items-center gap-1 w-[120px]" role="button" tabindex="0"
+                                            aria-label="Sort by Block"><span
+                                                class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Block</span><svg
+                                                width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                                <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                                <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                            </svg></div>
+                                        <div class="flex items-center gap-1 w-[156px] ml-auto" role="button"
+                                            tabindex="0" aria-label="Sort by Amount"><span
+                                                class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Amount</span><svg
+                                                width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                                <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                                <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                            </svg></div>
+                                        <div class="flex items-center gap-1 w-[120px]" role="button" tabindex="0"
+                                            aria-label="Sort by Created" aria-pressed="true"><span
+                                                class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Created</span><svg
+                                                width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                                <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                                <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#E6E6E6"
+                                                    stroke-width="1.5" stroke-linecap="square"></path>
+                                            </svg></div>
+                                    </div>
+                                    <div class="flex items-center justify-center py-[48px] px-[16px] w-full ">
+                                        <div
+                                            class="flex md:flex-row flex-col items-center justify-center gap-4 md:gap-6">
+                                            <img alt="Onyx Logo Shadow" loading="lazy" width="136" height="140"
+                                                decoding="async" data-nimg="1" style="color:transparent"
+                                                srcset="onyx_logo_shadow.svg 1x, onyx_logo_shadow-1.svg 2x"
+                                                src="onyx_logo_shadow-1.svg">
+                                            <div class="flex flex-col pb-[20px]">
+                                                <h3
+                                                    class="text-primary text-center md:text-left text-[20px] font-medium leading-[28px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off]">
+                                                    Empty Staking History</h3>
+                                                <p
+                                                    class="text-secondary text-center md:text-left text-[14px] font-normal leading-[20px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off]">
+                                                    Your history will appear here<br>once you make your first stake.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="block md:hidden">
+                            <div class="rounded-[8px] border border-[#1F1F1F] bg-[#141414]">
+                                <div
+                                    class="flex py-[12px] px-[16px] items-center justify-between self-stretch rounded-[8px] border border-[#1F1F1F] bg-[#141414] ">
+                                    <div class="flex items-center gap-1" role="button" tabindex="0"
+                                        aria-label="Sort by Type"><span
+                                            class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Type</span><svg
+                                            width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                            <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                stroke-width="1.5" stroke-linecap="square"></path>
+                                            <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                stroke-width="1.5" stroke-linecap="square"></path>
+                                        </svg></div>
+                                    <div class="flex items-center gap-1" role="button" tabindex="0"
+                                        aria-label="Sort by Amount"><span
+                                            class="text-secondary text-[14px] font-medium leading-[20px] font-sans [font-feature-settings:'ss11' on,'cv09' on,'liga' off,'calt' off]">Amount</span><svg
+                                            width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg" class="ml-1" aria-hidden="true">
+                                            <path d="M6.66669 7.49935L10 4.16602L13.3334 7.49935" stroke="#808080"
+                                                stroke-width="1.5" stroke-linecap="square"></path>
+                                            <path d="M13.3334 12.4993L10 15.8327L6.66669 12.4993" stroke="#808080"
+                                                stroke-width="1.5" stroke-linecap="square"></path>
+                                        </svg></div>
+                                </div>
+                            </div>
+                            <div class="mt-2 space-y-2">
+                                <div class="rounded-[8px] border border-[#1F1F1F] bg-[#141414]">
+                                    <div class="flex items-center justify-center py-[48px] px-[16px] w-full px-[16px]">
+                                        <div
+                                            class="flex md:flex-row flex-col items-center justify-center gap-4 md:gap-6">
+                                            <img alt="Onyx Logo Shadow" loading="lazy" width="136" height="140"
+                                                decoding="async" data-nimg="1" style="color:transparent"
+                                                srcset="onyx_logo_shadow.svg 1x, onyx_logo_shadow-1.svg 2x"
+                                                src="onyx_logo_shadow-1.svg">
+                                            <div class="flex flex-col pb-[20px]">
+                                                <h3
+                                                    class="text-primary text-center md:text-left text-[20px] font-medium leading-[28px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off]">
+                                                    Empty Staking History</h3>
+                                                <p
+                                                    class="text-secondary text-center md:text-left text-[14px] font-normal leading-[20px] font-sans [font-feature-settings:'ss11'_on,'cv09'_on,'liga'_off,'calt'_off]">
+                                                    Your history will appear here<br>once you make your first stake.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div><!--$--><!--/$-->
+    </div>
+    <section class="Toastify" aria-live="polite" aria-atomic="false" aria-relevant="additions text"
+        aria-label="Notifications Alt+T"></section>
+    <title>Onyx App</title>
+    <meta name="description"
+        content="Onyx is an infrastructure for a multi-asset, scalable, and cryptographically secure ledger. Powered by Onyxcoin (XCN).">
+    <meta name="application-name" content="Onyx App">
+    <meta name="author" content="Onyx Protocol">
+    <meta name="keywords"
+        content="onyx,xcn,onyx protocol,defi,onyxcoin,onyx ledger,crypto,blockchain,Ethereum,Chain,decentralized finance">
+    <meta name="creator" content="Onyx Protocol">
+    <meta name="publisher" content="Onyx Protocol">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Onyx App">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta property="og:title" content="Onyx App">
+    <meta property="og:description"
+        content="Onyx is an infrastructure for a multi-asset, scalable, and cryptographically secure ledger. Powered by Onyxcoin (XCN).">
+    <meta property="og:url" content="#">
+    <meta property="og:site_name" content="Onyx App">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://onyx.org/og_image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Onyx App - The backbone of Web3">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@onyxprotocol">
+    <meta name="twitter:creator" content="@onyxprotocol">
+    <meta name="twitter:title" content="Onyx App">
+    <meta name="twitter:description"
+        content="Onyx is an infrastructure for a multi-asset, scalable, and cryptographically secure ledger. Powered by Onyxcoin (XCN).">
+    <meta name="twitter:image" content="https://onyx.org/og_image.jpg">
+    <link rel="shortcut icon" href="favicon.ico"><ens-vkhawlthqkco
+        data-scrapbook-shadowdom="&lt;link rel=&quot;stylesheet&quot; href=&quot;ooS8x26HLHHsqhmlyXuTyW3A4-QzYgRX_2GY4kzcXjWmhykth6EW09wrRvL8tVeeMwM2E_t1UocANg1f5osrCun69FWJ4TsvgW8Y57I53zIAq7UTWmp-JZoQ.css&quot;&gt;"
+        data-scrapbook-shadowdom-mode="closed"></ens-vkhawlthqkco><next-route-announcer style="position: absolute;"
+        data-scrapbook-shadowdom="&lt;div aria-live=&quot;assertive&quot; id=&quot;__next-route-announcer__&quot; role=&quot;alert&quot; style=&quot;position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;&quot;&gt;&lt;/div&gt;"></next-route-announcer>
+    <script
+        data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()</script>
+</body>
+
+</html>
